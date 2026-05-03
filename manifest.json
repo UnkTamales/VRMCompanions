@@ -1,0 +1,10 @@
+{
+  "name": "VRMCompanions",
+  "description": "Overrides Offline Companions models with VRM characters using ValheimVRM. Lets you use custom VRM companions.",
+  "version_number": "0.2.0",
+  "website_url": "",
+  "dependencies": [
+    "ProfMags-Offline_Companions-1.2.8",
+    "Mayu-ValheimVRM-1.0.0"
+  ]
+}
